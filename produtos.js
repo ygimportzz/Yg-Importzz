@@ -46,39 +46,6 @@ const CATEGORIAS = [
       "G",
       "GG"
     ]
-  },
-  {
-    "id": "short-premium",
-    "nome": "Short Premium",
-    "preco": 120,
-    "tamanhos": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ]
-  },
-  {
-    "id": "short-sarja",
-    "nome": "Short Sarja",
-    "preco": 110,
-    "tamanhos": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ]
-  },
-  {
-    "id": "bermuda",
-    "nome": "Bermuda DryFit",
-    "preco": 110,
-    "tamanhos": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ]
   }
 ];
 const PRODUTOS = [
