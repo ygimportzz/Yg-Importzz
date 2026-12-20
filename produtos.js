@@ -26,17 +26,6 @@ const CONFIG = {
 };
 const CATEGORIAS = [
   {
-    "id": "times",
-    "nome": "Camisas de time",
-    "preco": 110,
-    "tamanhos": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ]
-  },
-  {
     "id": "street",
     "nome": "Premium Street",
     "preco": 100,
@@ -49,69 +38,6 @@ const CATEGORIAS = [
   }
 ];
 const PRODUTOS = [
-  {
-    "id": "corinthians-brasileiro",
-    "cat": "times",
-    "grupo": "Brasileiro",
-    "nome": "Corinthians",
-    "pers": true
-  },
-  {
-    "id": "flamengo-brasileiro",
-    "cat": "times",
-    "grupo": "Brasileiro",
-    "nome": "Flamengo",
-    "pers": true
-  },
-  {
-    "id": "santos-brasileiro",
-    "cat": "times",
-    "grupo": "Brasileiro",
-    "nome": "Santos",
-    "pers": true
-  },
-  {
-    "id": "feminina-brasileiro",
-    "cat": "times",
-    "grupo": "Brasileiro",
-    "nome": "Camisa feminina",
-    "pers": true
-  },
-  {
-    "id": "manchester-city",
-    "cat": "times",
-    "grupo": "Inglês",
-    "nome": "Manchester City",
-    "pers": true
-  },
-  {
-    "id": "river-plate",
-    "cat": "times",
-    "grupo": "Argentino",
-    "nome": "River Plate",
-    "pers": true
-  },
-  {
-    "id": "flamengo-retro",
-    "cat": "times",
-    "grupo": "Retrô",
-    "nome": "Flamengo retrô",
-    "pers": true
-  },
-  {
-    "id": "palmeiras-retro",
-    "cat": "times",
-    "grupo": "Retrô",
-    "nome": "Palmeiras retrô",
-    "pers": true
-  },
-  {
-    "id": "parma-retro",
-    "cat": "times",
-    "grupo": "Retrô",
-    "nome": "Parma retrô",
-    "pers": true
-  },
   {
     "id": "nike-swoosh",
     "cat": "street",
@@ -147,13 +73,5 @@ const PRODUTOS = [
     "cat": "street",
     "grupo": "Off White",
     "nome": "Off White Fita"
-  },
-  {
-    "id": "produto-teste",
-    "cat": "times",
-    "grupo": "nike",
-    "nome": "produto teste",
-    "preco": 67.42,
-    "pers": true
   }
 ];
